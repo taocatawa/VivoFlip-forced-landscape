@@ -2,6 +2,13 @@
 
 一个通过 Shizuku 调整屏幕方向的 Android 工具，适合需要手动切换横屏方向的场景。APK 安装后的应用名为「一键横屏」。
 
+## 当前版本 1.2.10
+
+- 安装包：[yijian-hengping-v1.2.10.apk](./yijian-hengping-v1.2.10.apk)（已同步为 [`base.apk`](./base.apk)）
+- 源码工程：[yijian-hengping-android-studio-v1.2.10.zip](./yijian-hengping-android-studio-v1.2.10.zip)
+
+1.2.10 修正了强制旋转后回桌面失效、指定应用打不开横屏，以及竖屏上下颠倒。这是 debug 签名包；如果手机上已安装旧的正式签名版本，需要先卸载再安装。
+
 ## 下载与安装
 
 1. 下载仓库中的 [`base.apk`](./base.apk)，在手机上打开并安装。若系统提示禁止安装，请按提示允许当前下载或文件管理应用安装未知来源应用。
