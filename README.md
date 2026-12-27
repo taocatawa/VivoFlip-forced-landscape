@@ -4,14 +4,15 @@
 
 ## 当前版本 1.3.0
 
-- 安装包：[yijian-hengping-v1.3.0.apk](./yijian-hengping-v1.3.0.apk)（已同步为 [`base.apk`](./base.apk)）
-- 源码工程：[yijian-hengping-android-studio-v1.3.0.zip](./yijian-hengping-android-studio-v1.3.0.zip)
+- 发布页：[v1.3.0](https://github.com/taocatawa/VivoFlip-forced-landscape/releases/tag/v1.3.0)
+- 安装包：[yijian-hengping-v1.3.0.apk](https://github.com/taocatawa/VivoFlip-forced-landscape/releases/download/v1.3.0/yijian-hengping-v1.3.0.apk)（仓库里的 [`base.apk`](./base.apk) 是同一份）
+- 源码工程：[yijian-hengping-android-studio-v1.3.0.zip](https://github.com/taocatawa/VivoFlip-forced-landscape/releases/download/v1.3.0/yijian-hengping-android-studio-v1.3.0.zip)
 
 1.3.0 把界面换成 LiquidDroid 玻璃控件。旋转逻辑与 1.2.10 相同：横屏 90°、反向横屏 270°、竖屏 180°、倒置 0°。需要 Android 12 或更高，且只支持 arm64。这是 debug 签名包；如果手机上已安装旧的正式签名版本，需要先卸载再安装。1.2.10 仍保留在仓库里，体积更小，最低支持 Android 8.0，但没有新界面。
 
 ## 下载与安装
 
-1. 下载仓库中的 [`base.apk`](./base.apk)，在手机上打开并安装。若系统提示禁止安装，请按提示允许当前下载或文件管理应用安装未知来源应用。
+1. 从[发布页](https://github.com/taocatawa/VivoFlip-forced-landscape/releases/tag/v1.3.0)下载 `yijian-hengping-v1.3.0.apk`，在手机上打开并安装。若系统提示禁止安装，请按提示允许当前下载或文件管理应用安装未知来源应用。
 2. 安装并启动 [Shizuku](https://shizuku.rikka.app/zh-hans/)。可以使用无线调试或 Root 启动；无线调试需先开启开发者选项和无线调试。
 3. 打开「一键横屏」，按提示连接 Shizuku，并在弹出的授权请求中允许该应用访问 Shizuku。
 
