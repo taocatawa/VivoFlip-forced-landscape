@@ -2,12 +2,12 @@
 
 一个通过 Shizuku 调整屏幕方向的 Android 工具，适合需要手动切换横屏方向的场景。APK 安装后的应用名为「一键横屏」。
 
-## 当前版本 1.2.10
+## 当前版本 1.3.0
 
-- 安装包：[yijian-hengping-v1.2.10.apk](./yijian-hengping-v1.2.10.apk)（已同步为 [`base.apk`](./base.apk)）
-- 源码工程：[yijian-hengping-android-studio-v1.2.10.zip](./yijian-hengping-android-studio-v1.2.10.zip)
+- 安装包：[yijian-hengping-v1.3.0.apk](./yijian-hengping-v1.3.0.apk)（已同步为 [`base.apk`](./base.apk)）
+- 源码工程：[yijian-hengping-android-studio-v1.3.0.zip](./yijian-hengping-android-studio-v1.3.0.zip)
 
-1.2.10 修正了强制旋转后回桌面失效、指定应用打不开横屏，以及竖屏上下颠倒。这是 debug 签名包；如果手机上已安装旧的正式签名版本，需要先卸载再安装。
+1.3.0 把界面换成 LiquidDroid 玻璃控件。旋转逻辑与 1.2.10 相同：横屏 90°、反向横屏 270°、竖屏 180°、倒置 0°。需要 Android 12 或更高，且只支持 arm64。这是 debug 签名包；如果手机上已安装旧的正式签名版本，需要先卸载再安装。1.2.10 仍保留在仓库里，体积更小，最低支持 Android 8.0，但没有新界面。
 
 ## 下载与安装
 
@@ -24,7 +24,7 @@
 
 ## 注意事项
 
-- APK 声明最低支持 Android 8.0；能否正常切换取决于手机系统、显示屏及 Shizuku 的运行状态。不同机型和系统版本的实际效果尚未验证。
+- 1.3.0 最低支持 Android 12，且只含 arm64。能否正常切换取决于手机系统、显示屏及 Shizuku 的运行状态。不同机型和系统版本的实际效果尚未验证。
 - 重启手机后，如使用无线调试启动 Shizuku，通常需要重新启动 Shizuku 并确认授权状态。
 - 若横屏没有生效，请先检查 Shizuku 是否正在运行、应用是否已获授权，以及是否选对显示屏；部分应用可能会自行修改方向。
 - 仓库提供的是 APK 和使用说明，APK 内部显示名称仍为「一键横屏」。
